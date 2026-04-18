@@ -22,6 +22,6 @@ public class UserEventPublisher {
                 "user.created",
                 event
         );
-        System.out.println("[UserService] Event published: " + event);
     }
 }
+
